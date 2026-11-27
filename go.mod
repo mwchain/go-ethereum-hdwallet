@@ -1,4 +1,4 @@
-module github.com/arunjot12/go-ethereum-hdwallet
+module github.com/mwchain/go-ethereum-hdwallet
 
 go 1.18
 

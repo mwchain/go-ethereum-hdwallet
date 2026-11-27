@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/arunjot12/go-ethereum-hdwallet"
+	"github.com/mwchain/go-ethereum-hdwallet"
 )
 
 func main() {
